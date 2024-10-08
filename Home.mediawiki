@@ -1,4 +1,6 @@
-== The Binding of Isaac ==
+== The Binding of Isaac == 
+<img src="https://upload.wikimedia.org/wikipedia/commons/8/8c/Binding_of_isaac_logo.png"/> 
+
 The Binding of Isaac est un [https://fr.wikipedia.org/wiki/Jeu_vid%C3%A9o_ind%C3%A9pendant|jeu indépendant] d''[[https://fr.wikipedia.org/wiki/Jeu_d%27action-aventure| action-aventure]] créé par [https://fr.wikipedia.org/wiki/Edmund_McMillen| Edmund McMillen] et Florian Himsl. Il est sorti le 28 septembre 2011 sur [ https://fr.wikipedia.org/wiki/Steam_(logiciel)| Steam]. Ce jeu fait parti de la catégorie des [https://fr.wikipedia.org/wiki/Roguelike| roguelike], c'est a dire que chaque parties est différentes l'une de l'autre par une génération aléatoire de l'organisations des salles à explorer, de l'apparition des objets ainsi que celle des Boss.
 
 L'ambiance visuelle générale est gore, malsaine et morbide de par la présence de monstre ayant l'aspect de fœtus, d'organes de corps démembrés et d'excréments ainsi que le décors des pièces représentants des donjons moyenâgeux, des entrailles et plein d'autres, cependant l'ambiance sonore est quant à elle beaucoup moins violente. [https://fr.wikipedia.org/wiki/Danny_Baranowsky| Danny Baranowsky] est le compositeur de la musique.
