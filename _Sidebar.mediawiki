@@ -6,5 +6,6 @@
 :# [[Lore|Histoire]]
 :# Spécificités du jeu
 :#* [[Monstre|Bestiaire]]
-:#* [[Salle|Pieces]]
+:#* [[Salle|Pièces]]
 :#* [[Objets|Objets]]
+:#* [[Babioles|Babioles]]
