@@ -6,7 +6,7 @@
 :# Spécificités du jeu
 :#* [[Perso|Personnages]]
 :#* [[Monstre|Bestiaire]]
-:#* [[Salle|Pièces]]
+:#* [[Salle|Structure]]
 :#* [[Objets|Objets]]
 :#* [[Babioles|Babioles]]
 
