@@ -11,3 +11,13 @@
 :#* [[Babioles|Babioles]]
 
 
+=== Crédits ===
+;''Développeur''
+:* '''Edmund McMillen'''
+;''Éditeur''
+:* '''Edmund McMillen'''
+;''Réalisateur''
+:* '''Edmund McMillen'''
+:* '''Florian Himsl'''
+
+
