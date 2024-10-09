@@ -5,6 +5,6 @@
 :# [[Repentance|The Binding of Isaac : Repentance]]
 :# [[Lore|Histoire]]
 :# Spécificitée du jeu
-:## [[Monstre|Bestiaire]]
-:## [[Salle|Pieces]]
-:## [[Objets|Objets]]
+:#* [[Monstre|Bestiaire]]
+:#* [[Salle|Pieces]]
+:#* [[Objets|Objets]]
