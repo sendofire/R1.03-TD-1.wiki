@@ -4,6 +4,7 @@
 :# [[Repentance|The Binding of Isaac : Repentance]]
 :# [[Lore|Histoire]]
 :# Spécificités du jeu
+:#* [[Perso|Personnages]]
 :#* [[Monstre|Bestiaire]]
 :#* [[Salle|Pièces]]
 :#* [[Objets|Objets]]
