@@ -9,5 +9,5 @@
 :#* [[Objets|Objets]]
 :#* [[Babioles|Babioles]]
 
-Développeur      Edmund Mcmillen
+Développeur    _____  Edmund Mcmillen
 
