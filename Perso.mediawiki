@@ -7,4 +7,12 @@ Le choix du personnages ce fait après avoir créé une nouvelle partie sur un �
 
 Comme montré dans l'image, l'écran de sélection permet de choisir son personnage selon ses statistiques de base mais elle permet aussi le choix de la difficulté et montre plusieurs autre paramètre tels que le nombres de victoire consécutives, les achèvements par personnage et la possibilité de choisir la graine de générations des salles et de leurs agencement.
 
+Le premier personnage jouable au début est Isaac, ses statistiques sont équilibrés et contrairement au autres, il n'a pas d'objets dés le débuts de chaque parties.
+<img src=" "/>
+Maggdaleine ce débloque si pendant une partie on arrive a avoir 7 réceptacles de cœur avec les effets d'objets et/ou de pilules obtenues.
+Elle commence avec 4 cœurs et une pilule qui une fois utilisé soigne toute la vie du personnage 
+<img src=" "/>
+
+<img src=" "/>
+
 <img src="https://steamuserimages-a.akamaihd.net/ugc/1767075700614863771/C6AD28F1C245A28FDBDB7154CDAD5F9C565D451C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"/>
