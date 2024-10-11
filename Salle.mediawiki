@@ -1,1 +1,27 @@
 == Salles ==
+Même si la génération des salles est aléatoires, certaines sont présente obligatoirement selon les situations.
+Voici certaines d'entres elles.
+
+La '''Salle du Trésor '''( Item room ) est une salle garantissant l'acquisition d'un objet/babiole déjà débloqué.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/3/3d/Lockeditemroomdoor.png/revision/latest?cb=20210821090856"/>
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/0/07/Itemroomdoor.png/revision/latest?cb=20210821085943"/>
+
+La '''Boutiques''' est, comme son nom l'explique, un lieu où il est possible d'acheter des objets, babioles, cœurs, clés et bombes.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/9/9e/Shop_door_locked.png/revision/latest?cb=20210826035851"/>
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/a/ae/Shop_door.png/revision/latest?cb=20210826035911"/>
+
+La '''Salle du Boss''' est la dernière salle ( dans une partie normale ) de l'étage et est le seul passage pour allez à l'étage suivant.
+Mais avant de pouvoir passer il faut battre un Boss choisis aléatoirement parmi ce débloqué.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/d/db/Bossroom.png/revision/latest?cb=20210821090006"/>
+
+La '''Salle Maudite''' est une salle qui peut avoir en elles des récompenses ( coffres, babioles, objets, pièces … ) ou des malus ( présence de monstres, de mini-boss, coffre piégés). Pour pouvoir y entrer, il faut perdre 1 demis cœur en passant par le porte.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/6/61/Curse_Room_Door.png/revision/latest?cb=20210821090810"/>
+
+La '''Salle de Défi''' à en elle un ou plusieurs coffres qui une fois ouvert, lance 3 vagues de monstres ou de boss selon l'étage, qui une fois battus dépose une récompense au sol ( généralement clés, bombes, coffres ou pièces ).
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/4/40/Challenge_Room.png/revision/latest?cb=20210821091248"/>
+
+Les '''Salles Secrètes''', sont des salles n'apparaissant pas dans
+<img src=""/>
+
+<img src=""/>
+<img src=""/>
