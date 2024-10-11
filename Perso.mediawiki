@@ -33,7 +33,9 @@ Ce personnage se réfère à Judas, l'un des disciple des jésus et celui qui l'
 
 <img src="https://cdn.discordapp.com/attachments/1282945684487798815/1293877079628058644/maxresdefault.png?ex=6708f86e&is=6707a6ee&hm=e98d00dfee99450dde5d92136256ee9276d083605082220b7717b96623e9abf2&"/>
 
-<img src=""/>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnd4H8cTxTKlViNm5HNFvffLcTo2wVExvDp5PI5W2j4A4qfT03KV0Qf0THPBO9Al98y8s&usqp=CAU"/>
+
+<img src="https://i.ytimg.com/vi/-8FPZUVETIg/sddefault.jpg"/>
 
 <img src=""/>
 
@@ -54,9 +56,6 @@ Ce personnage se réfère à Judas, l'un des disciple des jésus et celui qui l'
 <img src=""/>
 
 <img src=""/>
-
-<img src=""/>
-
 
 
 <img src="https://steamuserimages-a.akamaihd.net/ugc/1767075700614863771/C6AD28F1C245A28FDBDB7154CDAD5F9C565D451C/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false"/>
