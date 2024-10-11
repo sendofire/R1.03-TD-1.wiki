@@ -7,23 +7,23 @@ Le choix du personnages ce fait après avoir créé une nouvelle partie sur un �
 
 Comme montré dans l'image, l'écran de sélection permet de choisir son personnage selon ses statistiques de base mais elle permet aussi le choix de la difficulté et montre plusieurs autre paramètre tels que le nombres de victoire consécutives, les achèvements par personnage et la possibilité de choisir la graine de générations des salles et de leurs agencement.
 
-Le premier personnage jouable au début est Isaac, ses statistiques sont équilibrés et contrairement au autres, il n'a pas d'objets dés le débuts de chaque parties.
+Le premier personnage jouable au début est '''Isaac''', ses statistiques sont équilibrés et contrairement au autres, il n'a pas d'objets dés le débuts de chaque parties.
 
 <img src=" "/>
 
-Magdalene ce débloque si pendant une partie on arrive a avoir 7 réceptacles de cœur avec les effets d'objets et/ou de pilules obtenues.
+'''Magdalene''' ce débloque si pendant une partie on arrive a avoir 7 réceptacles de cœur avec les effets d'objets et/ou de pilules obtenues.
 Elle commence avec 4 cœurs une une pilule qui une fois utilisé soigne toute la vie du personnage et un objet nommé "Yum Heart" qui permet de redonner un cœur perdu en prenant un dégâts .
 Ce personnage comme la majorité des autres personnages, fait référence à une personne biblique, ici elle fait référence à Marie Madeleine.
 
 <img src="https://cdn.discordapp.com/attachments/1282945684487798815/1293861232570531880/250.png?ex=6708e9ac&is=6707982c&hm=fda785b76381b4f7e679de1a674e3dd3782d1e07936a56e1ad60626733ccf38e&"/>
 
-Cain est un personnage qui a deux cœur en débuts de partie mais en contrepartie il fait énormément de dégâts et a un objet appelé "Lucky foot" qui donne un bonus de +1 en chance, qui permet d'avoir uniquement des effets positifs quand on consomme une pilule et qui augmente drastiquement les chances de succès sur des machines (Banque de sang, Machine à sous et Machine à pinces).
+'''Cain''' est un personnage qui a deux cœur en débuts de partie mais en contrepartie il fait énormément de dégâts et a un objet appelé "Lucky foot" qui donne un bonus de +1 en chance, qui permet d'avoir uniquement des effets positifs quand on consomme une pilule et qui augmente drastiquement les chances de succès sur des machines (Banque de sang, Machine à sous et Machine à pinces).
 Il s'obtient seulement si le joueur arrive à collecter 55 pièces ou plus en une seule partis.
 Dans la bible Cain est le fils d'Adam et Ève et est le premier homme à avoir commis un meurtre, de plus la personne qu'il assassine est son frère Abel. 
 
 <img src="https://cdn.discordapp.com/attachments/1282945684487798815/1293863776856051773/250.png?ex=6708ec0b&is=67079a8b&hm=aaeb3beffe0107f1ffa202f4a459143919bc377fdf1224abf06f3aea566bfbd5&"/>
 
-Pour débloquer Judas, il faut tuer SATAN qui est un des boss du jeu au moins une fois avec n'importe quel personnage.
+Pour débloquer '''Judas''', il faut tuer SATAN qui est un des boss du jeu au moins une fois avec n'importe quel personnage.
 Quand il est choisis, on commence la partie avec 1 seule cœur qui est compensé avec une grande capacité à faire des dégâts et un objets activables, "Book of Belial" qui passivement augmente les chances d'avoir une salle devil deal ou god room et une fois activé il augmente les dégâts de deux.
 Ce personnage se réfère à Judas, l'un des disciple des jésus et celui qui l'a trahis.
 
