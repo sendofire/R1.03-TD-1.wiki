@@ -20,8 +20,10 @@ La '''Salle Maudite''' est une salle qui peut avoir en elles des récompenses ( 
 La '''Salle de Défi''' à en elle un ou plusieurs coffres qui une fois ouvert, lance 3 vagues de monstres ou de boss selon l'étage, qui une fois battus dépose une récompense au sol ( généralement clés, bombes, coffres ou pièces ).
 <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/4/40/Challenge_Room.png/revision/latest?cb=20210821091248"/>
 
-Les '''Salles Secrètes''', sont des salles n'apparaissant pas dans
-<img src=""/>
+Les '''Salles Secrètes''', sont des salles n'apparaissant pas sur la carte mais elles néanmoins présente dans l'étages.
+Pour pouvoir y accéder, il faut soit exploser une bombe contre le mur d'une salle en espérant qu'elle soit de l'autre cotés ou obtenir un objet permettant d'ouvrir ou de voir tout les salles secrètes de/des étages.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/1/19/Secret_Room_Door.png/revision/latest?cb=20210825021359"/>
+
 
 <img src=""/>
 <img src=""/>
