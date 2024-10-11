@@ -3,7 +3,6 @@
 :# [[Home|Accueil]]
 :# [[Lore|Histoire]]
 :# [[Repentance|The Binding of Isaac : Repentance]]
-:# Spécificités du jeu
 :#* [[Perso|Personnages]]
 :#* [[Monstre|Bestiaire]]
 :#* [[Salle|Structure]]
