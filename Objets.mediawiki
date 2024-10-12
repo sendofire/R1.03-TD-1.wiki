@@ -1,1 +1,8 @@
 == Objets ==
+
+
+Les objets dans '''''The Binding Of Isaac''''' sont séparer en deux grands groupes:
+:* Les Items ( objets )
+:* Les Trinkets ( Babioles )
+
+
