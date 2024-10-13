@@ -12,10 +12,13 @@ De plus on peut catégoriser chaque objets/babioles:
 :*les familiers,
 :*les modificateur de ressources,
 :*les modificateur de larmes,
-:*...
+:*…
 
 
 Les Objets peuvent être obtenue dans différentes salles et situation.
-*Les salles au trésors présente toujours une objet ou un babiole <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/3/3d/Lockeditemroomdoor.png/revision/latest?cb=20210821090856"/>.
+*Les salles au trésors présente toujours une objet ou un babiole.
+*Les Boutiques présente plusieurs ressources dont parfois des objets et des babioles.
+*Un monstre d'Elite peut parfois relâcher un objets.
 
-*Les 
+De plus avec le nouveau DLC Repentance, plus de 200 nouveaux objets et babioles ont été rajouté, ce qui fait maintenant un totale de 719 objets et babioles.
+Pour une liste complète : [[Liste| https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&ved=2ahUKEwiu7JOeyIuJAxVPUKQEHdaNHkEQFnoECBkQAQ&url=https%3A%2F%2Ftboi.com%2F&usg=AOvVaw1o76mBH3VeHfQvd_NdhI9C&opi=89978449]]
