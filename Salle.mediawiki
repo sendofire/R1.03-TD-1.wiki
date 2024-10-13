@@ -14,6 +14,11 @@ La '''Salle du Boss''' est la dernière salle ( dans une partie normale ) de l'�
 Mais avant de pouvoir passer il faut battre un Boss choisis aléatoirement parmi ce débloqué.
 <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/d/db/Bossroom.png/revision/latest?cb=20210821090006"/>
 
+A la fin de chaque combats de boss, il y a un certain pourcentage de chance qu'une porte amenant à un''' Devil Deal''' ou à une '''God Room''' apparaisse.
+Ces deux salles on le même rôle que la ''Salle au trésor'', à la seule différence que les objets proposés son dans une certaine catégorie ( angélique pour God room et diabolique pour Devil deal ). De plus dans le Devil deal il faut payer avec de la vie pour recevoir l'objet voulue.
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/8/88/Devil_Room.png/revision/latest?cb=20210821090948"/>
+<img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/a/a2/Angel_Room.png/revision/latest?cb=20210821092309"/>
+
 La '''Salle Maudite''' est une salle qui peut avoir en elles des récompenses ( coffres, babioles, objets, pièces … ) ou des malus ( présence de monstres, de mini-boss, coffre piégés). Pour pouvoir y entrer, il faut perdre 1 demis cœur en passant par le porte.
 <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/6/61/Curse_Room_Door.png/revision/latest?cb=20210821090810"/>
 
