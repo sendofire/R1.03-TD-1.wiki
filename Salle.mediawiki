@@ -29,6 +29,4 @@ Les '''Salles Secrètes''', sont des salles n'apparaissant pas sur la carte mais
 Pour pouvoir y accéder, il faut soit exploser une bombe contre le mur d'une salle en espérant qu'elle soit de l'autre cotés ou obtenir un objet permettant d'ouvrir ou de voir tout les salles secrètes de/des étages.
 <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/1/19/Secret_Room_Door.png/revision/latest?cb=20210825021359"/>
 
-
-<img src=""/>
-<img src=""/>
+Pour plus d'information : [[WikiFandom| https://bindingofisaacrebirth.fandom.com/fr/wiki/Salles]]
