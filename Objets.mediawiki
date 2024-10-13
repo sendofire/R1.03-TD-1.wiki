@@ -13,3 +13,9 @@ De plus on peut catégoriser chaque objets/babioles:
 :*les modificateur de ressources,
 :*les modificateur de larmes,
 :*...
+
+
+Les Objets peuvent être obtenue dans différentes salles et situation.
+*Les salles au trésors présente toujours une objet ou un babiole <img src="https://static.wikia.nocookie.net/bindingofisaacre_gamepedia/images/3/3d/Lockeditemroomdoor.png/revision/latest?cb=20210821090856"/>.
+
+*Les 
