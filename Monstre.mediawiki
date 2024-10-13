@@ -1,1 +1,11 @@
 == Monstres ==
+
+Les Monstres sont les différentes créatures et ennemis rencontrés dans le jeu.
+
+La plupart des monstres (à part quelques exceptions) infligeront des dégâts à Isaac en le touchant ou en lui tirant dessus. Moins fréquemment, ils invoquent des ennemis supplémentaires, propagent une flaque ou encore essaient d'affecter les mouvements du joueur. Certains monstres se renforcent au fur et à mesure que le joueur avance dans la partie. En plus de cette grande variété de monstres, il existe des versions spéciales de ces ennemis, appelées élites. Ils ont une couleur ou taille différente et plus de vie. En mourant, ils peuvent lâcher des ressources. Il existe également des élites pour les boss.
+
+Actuellement, le bestiaires du jeu compte 196 monstres différents dont 140 provenant du DLC Repentance.
+
+Tous les monstre n'apparaissent pas dés le première étages, certains apparaisse dans des salles précise et d'autres n'ont pas de restrictions de salles.
+
+Bestiaire complet [[ici| https://bindingofisaacrebirth.fandom.com/fr/wiki/Monstres]]
