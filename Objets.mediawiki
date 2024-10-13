@@ -5,4 +5,11 @@ Les objets dans '''''The Binding Of Isaac''''' sont séparer en deux grands grou
 :* Les Items ( objets )
 :* Les Trinkets ( Babioles )
 
-
+Dans ces deux groupes il y a 5 niveaux de rareté allant de 0 à 4, 4 étant le meilleur niveau.
+De plus on peut catégoriser chaque objets/babioles:
+:*les modificateur de statistiques,
+:*les modificateur d'environnement,
+:*les familiers,
+:*les modificateur de ressources,
+:*les modificateur de larmes,
+:*...
