@@ -39,7 +39,7 @@ Elle commence la partie avec deux cœurs et si elle prend un dégâts, un oiseau
 Pour débloquer '''Samson''', il faut passer deux étages sans subir aucun dégâts.
 Samson commence avec 3 cœurs et un objet appelé Bloody Lust (soif de sang) qui augmente les dégâts si il prend des dégâts, l'effet dure seulement le temps de l'étages.
 
-<img src="https://cdn.discordapp.com/attachments/1282945684487798815/1294024563360792636/9k.png?ex=670c24c9&is=670ad349&hm=288b6e8165a9321ac240a45a124da7197efb65c25b442084937e9dba9016d0f6&"/>
+<img src="https://static.wikia.nocookie.net/bindingofisaac/images/3/32/Unbenannt434.png/revision/latest/scale-to-width-down/250?cb=20120528182312"/>
 
 
 En plus de ces personnages, le DLC Repentance rajoute une version alternative ( corrompue ) à chaque personnage qui change totalement la façon de jouer.
